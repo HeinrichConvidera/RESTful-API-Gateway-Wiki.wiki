@@ -1,0 +1,1 @@
+Design and implementation of a REST-API gateway for the consolidation of existing distributed resources.
