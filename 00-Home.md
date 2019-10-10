@@ -3,7 +3,7 @@
 This system was developed as part of a bachelor thesis.
 
 The thesis is:
-> Design and implementation of a REST-API gateway for the consolidation of existing distributed resources.
+> Design and implementation of a RESTful-API Gateway for the consolidation of existing distributed resources.
 
 ## Table of Contents
 
