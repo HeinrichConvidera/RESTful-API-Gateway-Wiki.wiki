@@ -7,7 +7,7 @@
 
 ## Get data via REST API
 
-By default all data will be responsed. If you want to limit the response to just a few fields you could pass the fields via the query operator.
+By default all data will be responded. If you want to limit the response to just a few fields you could pass the fields via the query operator.
 
 ```bash
 # field limitation examples
