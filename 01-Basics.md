@@ -10,9 +10,9 @@
 
 ## User / API Token
 
-Almost all activities require a user / API token. In this system user tokens and API tokens will be the same. How to pass the api token see [here](#authentication).
+Almost all activities require an user / API token. In this system user tokens and API tokens will be the same. How to pass the api token see [here](#authentication).
 
-To get an api token register yourself on the [registration page](http://localhost/gateway/register).
+To get an api token you have to register yourself on the [registration page](http://localhost/gateway/register).
 
 Here you can enter your data to register yourself.
 
@@ -22,7 +22,7 @@ Here you can enter your data to register yourself.
 
 > **Important**: Copy and save the API token. Only the hash will be saved that means the token can **not** be restored if you lose it.
 
-After you are registered your are also able to log yourself in.
+After you are registered you are also able to log yourself in.
 
 | ![login](/images/app/login.png) | 
 |:--:| 
@@ -31,13 +31,13 @@ After you are registered your are also able to log yourself in.
 
 ## Authentication
 
-The authentication is provide with Laravels API authentication.
+The authentication is provided with Laravels API authentication.
 
 > There are several ways of passing the API token to your application. [...] You may choose any of these approaches based on the needs of your application.
 
 For more information see the [Laravel documentation](https://laravel.com/docs/6.0/api-authentication#passing-tokens-in-requests).
 
-One of the easiest ways is to add the qurry operator api_token:
+One of the easiest ways is to add the query operator api_token:
 ```bash
 '<url>?api_token=<your-api-token>'
 ```
