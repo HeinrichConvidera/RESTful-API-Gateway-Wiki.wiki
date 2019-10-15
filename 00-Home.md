@@ -16,11 +16,14 @@ The thesis is:
 
 ## Situation
 
-In the software development one sees in the meantime from only one large monolith to develop. Many small self-contained micro services are preferred. In some constellations, however, the problem now arises that an information object is distributed over several microservices. In other cases, the required information is distributed over several systems. This bachelor thesis topic deals with this problem limited to the distributed retrieval of information via RESTful APIs.
+??
+In the software development one sees in the meantime from only one large monolith to develop. 
+??
+Many small self-contained micro services are preferred. In some constellations, the problem now arises that an information object is distributed over several microservices. In other cases, the required information is distributed over several systems. This bachelor thesis topic deals with this problem limited to the distributed retrieval of information via RESTful APIs.
 
 ## Objective
 
-A central unit is to be created where RESTful APIs can be registered. All requests, in particular GET requests, are to be made via this central unit. In the following this central unit is called RESTful API Gateway.
+A central unit is to be created where RESTful APIs can be registered. All requests, in particular GET requests, are to be made via this central unit. In the following part this central unit is called RESTful API Gateway.
 
 ## Delimitation
 
@@ -38,7 +41,7 @@ Unfortunately, all diagrams were created in German. Hopefully the diagrams will 
 |:--:| 
 | <small>Figure 01: *Example Constellation of the RESTful API Gateway (german)*</small> |
 
-The following table illustrates which service, which API, and thus which data are offered in this example.
+The following table illustrates the different services of the different APIs.
 
 | Service 1 | Service 1 | Service 2 | Service 3 |
 |--|--|--|--|
@@ -46,7 +49,7 @@ The following table illustrates which service, which API, and thus which data ar
 | `User: {`<br />&emsp;`name,`<br />&emsp;`address`<br />`}` | `Car: {`<br />&emsp;`name,`<br />&emsp;`image`<br />`}` | `User: {`<br />&emsp;`name,`<br />&emsp;`email`<br />`}` | `User: {`<br />&emsp;`birthday,`<br />&emsp;`image`<br />`}` |
 <small>Table 01: *Information about services, their RESTful APIs and data in this example*</small>
 
-Via the RESTful API gateway, user data can now be queried centrally. For example, if you want to query the name, e-mail and address of a user, the following query should be possible:
+Via the RESTful API gateway user data can now be queried centrally. For example, if you want to query the name, e-mail and address of a user the following query should be possible:
 
 `GET /users/{user_id}?fields=name|email|address` (1)
 
@@ -54,7 +57,7 @@ To get all user data:
 
 `GET /users` (2)
 
-With the help of the fragments in the request (1): name, e-mail and address, the RESTful API can find out which APIs have to be requested with the help of the registered APIs and their descriptions. In this case, these would be API A and API C. The responses are then returned in combination.
+With the help of the fragments in the request (1): name, e-mail and address, the RESTful API can find out which APIs have to be requested with the help of the registered APIs and their descriptions. In this case these would be API A and API C. Then the responses are returned in combination.
 
 ```
 User: {
