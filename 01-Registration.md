@@ -1,6 +1,6 @@
 # Registration
 
-This chapter deals with the subject of registration and how to offer your APIs.
+This chapter deals with the registration process and how to offer your APIs.
 
 ## Table of Contents
 
@@ -18,11 +18,11 @@ This chapter deals with the subject of registration and how to offer your APIs.
 
 ## API Definition
 
-To register an API the system requieres an OpenAPI specification v3 of your API.
+To register an API the system requires an OpenAPI specification v3 of your API.
 
 > **OpenAPI Specification** (formerly Swagger Specification) is an API description format for REST APIs. An OpenAPI file allows you to describe your entire API.
 
-For more information about OpenAPI visit there [homepage](https://swagger.io/docs/specification/about/) or look to the decisions of the [implementation chapter](./05-Implementation#openapi).
+For more information about OpenAPI visit here [homepage](https://swagger.io/docs/specification/about/) or see to the decisions of the [implementation chapter](./05-Implementation#openapi).
 
 
 ## Register API
@@ -50,13 +50,13 @@ data='{
 curl -d "'"${data}"'" -H "Content-Type: application/json" -X POST "${url}"
 ```
 
-> **Note:** The Response is the saved API resource with its ID.
+> **Note:** The response is the saved API resource with its Id.
 
-Note: REST resources should always be plural. But may REST API in this world ignore this rule. To match the resource user and users together and fix the singular form each resource name will be tried to pluralize.
+Note: REST resources should always be plural. ??But may REST API in this world ignore this rule??. To match the resource user and users together and fix the singular form each resource name will be tried to pluralize.
 
 ## Change resource names
 
-If you are using non standard resource names you have the change to change them when you register the API.
+If you are using non standard resource names you have to change them when you register the API.
 
 ```bash
 url="http://localhost/gateway/api?api_token=<api-token>"
@@ -70,14 +70,14 @@ data='{
 curl -d "'"${data}"'" -H "Content-Type: application/json" -X POST "${url}"
 ```
 
-> **Note:** Resource will by default tried to be pluralized.  
+> **Note:** If possible, a resource will be pluralized.
 > `/user -> /users`
 
-## Resource whitelist blacklist
+## Resource whitelist/blacklist
 
-To restrict your offert resources you can you a whitelist or blacklist.
+To restrict your offered resources you can use a whitelist or blacklist.
 
-With include you especially define which resources you only offers and with exclude you define which resources from the OpenAPI definition you especially exclude from your offer.
+??With the include of a whitelist or blacklist you especially define which resources you only offers and which exclude you define which resources from the OpenAPI definition you especially exclude from your offer.??
 
 ```bash
 # whitelist with include
@@ -123,11 +123,11 @@ curl "http://localhost/gateway/api/<api-id>?api_token=<api-token>"
 
 ## Update API
 
-An update is technically the following:
+How to update:
 1. delete existing API
 2. store new API
 
-As the registration it is possible to pass the OpenAPI definition via file, text or url.
+Like in the registration it is possible to pass the OpenAPI definition via file, text or url.
 
 ```bash
 url="http://localhost/gateway/api/<api-id>?api_token=<api-token>"
@@ -164,7 +164,7 @@ php artisan api:evaluate
 
 ## Gateway Open API Definition
 
-The gateway will allways generate a new openapi definition after API changes and api evaluations. This definition is avalible under [http://localhost/openapi.yaml](http://localhost/openapi.yaml).
+The gateway will always generate a new OpenApi definition after API changes and api evaluations. This definition is available under [http://localhost/openapi.yaml](http://localhost/openapi.yaml).
 
 ```bash
 # manually start api generation
