@@ -16,18 +16,18 @@ To get an API token you have to register yourself on the registration page: `/ga
 
 Here you can enter your data to register yourself.
 
-| ![register](/images/app/register.png) | 
+| ![register](./images/app/register.png) | 
 |:--:| 
-| <small>Figure 1-01: *Registration*</small> |
+| <small>Figure 10-1: *Registration*</small> |
 
 > **Important**: Copy and save the API token.
 > Only the hash will be saved that means the token can **not** be restored if you lose it.
 
 After you are registered you are also able to log yourself in.
 
-| ![login](/images/app/login.png) | 
+| ![login](./images/app/login.png) | 
 |:--:| 
-| <small>Figure 1-02: *Login*</small> |
+| <small>Figure 10-2: *Login*</small> |
 
 
 ## Authentication

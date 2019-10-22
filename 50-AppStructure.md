@@ -30,74 +30,74 @@ Classes and packages that are gray are external modules that are only available 
 ## Overview
 | ![overview](./images/class-diagrams/overview.png) | 
 |:--:| 
-| <small>Figure 4-01: *Class Diagram: Overview*</small> |
+| <small>Figure 50-01: *Class Diagram: Overview*</small> |
 
 ## Database
 | ![http](./images/class-diagrams/database.png) | 
 |:--:| 
-| <small>Figure 4-02: *Class Diagram: Database*</small> |
+| <small>Figure 50-02: *Class Diagram: Database*</small> |
 
 ## Http
 | ![http](./images/class-diagrams/http.png) | 
 |:--:| 
-| <small>Figure 4-03: *Class Diagram: Http*</small> |
+| <small>Figure 50-03: *Class Diagram: Http*</small> |
 
 ### Controller
 | ![http-controllers](./images/class-diagrams/controllers.png) | 
 |:--:| 
-| <small>Figure 4-04: *Class Diagram: Controller*</small> |
+| <small>Figure 50-04: *Class Diagram: Controller*</small> |
 
 ### Requests
 | ![http-requests](./images/class-diagrams/requests.png) | 
 |:--:| 
-| <small>Figure 4-05: *Class Diagram: Requests*</small> |
+| <small>Figure 50-05: *Class Diagram: Requests*</small> |
 
 ### Resources
 | ![http-resources](./images/class-diagrams/resources.png) | 
 |:--:| 
-| <small>Figure 4-06: *Class Diagram: Resources*</small> |
+| <small>Figure 50-06: *Class Diagram: Resources*</small> |
 
 ## Converters
 | ![converter](./images/class-diagrams/database.png) | 
 |:--:| 
-| <small>Figure 4-07: *Class Diagram: Converters*</small> |
+| <small>Figure 50-07: *Class Diagram: Converters*</small> |
 
 ### OpenAPI
 | ![converter-openapi](./images/class-diagrams/openapi.png) | 
 |:--:| 
-| <small>Figure 4-08: *Class Diagram: OpenAPI*</small> |
+| <small>Figure 50-08: *Class Diagram: OpenAPI*</small> |
 
 ### GraphQL
 | ![converter-graphql](./images/class-diagrams/graphql.png) | 
 |:--:| 
-| <small>Figure 4-09: *Class Diagram: GraphQL*</small> |
+| <small>Figure 50-09: *Class Diagram: GraphQL*</small> |
 
 ## Enumerations
 | ![enumerations](./images/class-diagrams/enumerations.png) | 
 |:--:| 
-| <small>Figure 4-10: *Class Diagram: Enumerations*</small> |
+| <small>Figure 50-10: *Class Diagram: Enumerations*</small> |
 
 ## Exceptions
 | ![exceptions](./images/class-diagrams/exceptions.png) | 
 |:--:| 
-| <small>Figure 4-11: *Class Diagram: Exceptions*</small> |
+| <small>Figure 50-11: *Class Diagram: Exceptions*</small> |
 
 ## Helpers
 | ![helpers](./images/class-diagrams/helpers.png) | 
 |:--:| 
-| <small>Figure 4-12: *Class Diagram: Helpers*</small> |
+| <small>Figure 50-12: *Class Diagram: Helpers*</small> |
 
 ## Jobs
 | ![jobs](./images/class-diagrams/jobs.png) | 
 |:--:| 
-| <small>Figure 4-13: *Class Diagram: Jobs*</small> |
+| <small>Figure 50-13: *Class Diagram: Jobs*</small> |
 
 ## Commands
 | ![console-commands](./images/class-diagrams/commands.png) | 
 |:--:| 
-| <small>Figure 4-14: *Class Diagram: Commands*</small> |
+| <small>Figure 50-14: *Class Diagram: Commands*</small> |
 
 ## Migrations
 | ![migrations](./images/class-diagrams/migrations.png) | 
 |:--:| 
-| <small>Figure 4-15: *Class Diagram: Migrations*</small> |
+| <small>Figure 50-15: *Class Diagram: Migrations*</small> |

@@ -39,11 +39,58 @@ Hopefully the diagrams will be translated in the future.
 
 The following table illustrates the different services of the different APIs.
 
+<!--
 | Service 1 | Service 1 | Service 2 | Service 3 |
 |--|--|--|--|
 | API A | API B | API C | API D |
 | `User: {`<br />&emsp;`name,`<br />&emsp;`address`<br />`}` | `Car: {`<br />&emsp;`name,`<br />&emsp;`image`<br />`}` | `User: {`<br />&emsp;`name,`<br />&emsp;`email`<br />`}` | `User: {`<br />&emsp;`birthday,`<br />&emsp;`image`<br />`}` |
 <small>Table 01: *Information about services, their RESTful APIs and data in this example*</small>
+-->
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">Service 1</th>
+      <th>Service 2</th>
+      <th>Service 3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <code>User: {</code><br>
+        &emsp;<code>name,</code><br>
+        &emsp;<code>address</code><br>
+        <code>}</code>
+      </td>
+      <td>
+        <code>Car: {</code><br>
+        &emsp;<code>name,</code><br>
+        &emsp;<code>image</code><br>
+        <code>}</code>
+      </td>
+      <td>
+        <code>User: {</code><br>
+        &emsp;<code>name,</code><br>
+        &emsp;<code>email</code><br>
+        <code>}</code>
+      </td>
+      <td>
+        <code>User: {</code><br>
+        &emsp;<code>birthday,</code><br>
+        &emsp;<code>image</code><br>
+        <code>}</code>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="4">
+        <small>
+          Table 01:
+          <i>Information about services, their RESTful APIs and data in this example</i>
+        </small>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 Via the RESTful API gateway user data can now be queried centrally.
 For example, if you want to query the name, e-mail and address of a user the following query should be possible:

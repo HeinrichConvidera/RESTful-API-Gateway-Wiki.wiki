@@ -64,7 +64,7 @@ To keep a visual difference between these package types we create a new package 
 
 | ![user login](./images/class-diagrams/uml-package.png) | ![user login](./images/class-diagrams/uml-logic-package.png) |
 |:--:| :--:| 
-| <small>Figure 5-01: *Class Diagram: Package*</small> | <small>Figure 5-02: *Class Diagram: Logic Package*</small> |
+| <small>Figure 60-1: *Class Diagram: Package*</small> | <small>Figure 60-2: *Class Diagram: Logic Package*</small> |
 
 ## Plural <-> Singular
 To convert a word from singular to plural or vice versa we use a slightly modified version of the [CakePHP Inflector](https://github.com/cakephp/cakephp/blob/master/src/Utility/Inflector.php).
