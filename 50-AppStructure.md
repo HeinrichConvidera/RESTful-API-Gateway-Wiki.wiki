@@ -87,17 +87,22 @@ Classes and packages that are gray are external modules that are only available 
 |:--:| 
 | <small>Figure 50-12: *Class Diagram: Helpers*</small> |
 
+### Optimization
+| ![helpers](./images/class-diagrams/optimization.png) | 
+|:--:| 
+| <small>Figure 50-13: *Class Diagram: Optimization*</small> |
+
 ## Jobs
 | ![jobs](./images/class-diagrams/jobs.png) | 
 |:--:| 
-| <small>Figure 50-13: *Class Diagram: Jobs*</small> |
+| <small>Figure 50-14: *Class Diagram: Jobs*</small> |
 
 ## Commands
 | ![console-commands](./images/class-diagrams/commands.png) | 
 |:--:| 
-| <small>Figure 50-14: *Class Diagram: Commands*</small> |
+| <small>Figure 50-15: *Class Diagram: Commands*</small> |
 
 ## Migrations
 | ![migrations](./images/class-diagrams/migrations.png) | 
 |:--:| 
-| <small>Figure 50-15: *Class Diagram: Migrations*</small> |
+| <small>Figure 50-16: *Class Diagram: Migrations*</small> |
